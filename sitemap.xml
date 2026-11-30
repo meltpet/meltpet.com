@@ -2,10 +2,11 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
     <!-- Primary Pages -->
-    <url><loc>https://www.meltpet.com/</loc><lastmod>2026-09-20</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>
+    <url><loc>https://www.meltpet.com/</loc><lastmod>2026-12-01</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>
     <!-- Pin Gallery — public visual board (indexable; the admin console is robots-blocked) -->
     <url><loc>https://www.meltpet.com/gallery</loc><lastmod>2026-09-20</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
     <!-- Tools -->
+    <url><loc>https://www.meltpet.com/new-indoor-cat-planner</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
     <url><loc>https://www.meltpet.com/breed-finder</loc><lastmod>2026-07-29</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
     <url><loc>https://www.meltpet.com/dog-breed-finder</loc><lastmod>2026-07-29</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
     <url><loc>https://www.meltpet.com/cat-breed-finder</loc><lastmod>2026-09-05</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
@@ -78,7 +79,7 @@
     <url><loc>https://www.meltpet.com/best-dog-food-dry-vs-wet-vs-raw</loc><lastmod>2026-06-23</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
     <url><loc>https://www.meltpet.com/pet-insurance-worth-it</loc><lastmod>2026-09-05</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
     <!-- Checklists -->
-    <url><loc>https://www.meltpet.com/new-kitten-checklist</loc><lastmod>2026-09-18</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+    <url><loc>https://www.meltpet.com/new-kitten-checklist</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
     <url><loc>https://www.meltpet.com/new-puppy-checklist</loc><lastmod>2026-09-18</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
     <!-- Seasonal -->
     <url><loc>https://www.meltpet.com/summer-dog-safety</loc><lastmod>2026-07-08</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
@@ -99,10 +100,10 @@
     <url><loc>https://www.meltpet.com/cat-dental-care-guide</loc><lastmod>2026-09-18</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
     <url><loc>https://www.meltpet.com/cat-not-eating</loc><lastmod>2026-11-26</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
     <!-- Info Pages -->
-    <url><loc>https://www.meltpet.com/sitemap-page</loc><lastmod>2026-09-05</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+    <url><loc>https://www.meltpet.com/sitemap-page</loc><lastmod>2026-12-01</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
     <url><loc>https://www.meltpet.com/about</loc><lastmod>2026-07-29</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
     <url><loc>https://www.meltpet.com/affiliate-disclosure</loc><lastmod>2026-10-30</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
-    <url><loc>https://www.meltpet.com/privacy</loc><lastmod>2026-11-28</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
+    <url><loc>https://www.meltpet.com/privacy</loc><lastmod>2026-12-01</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
     <url><loc>https://www.meltpet.com/how-long-do-dogs-live</loc><lastmod>2026-11-08</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
     <url><loc>https://www.meltpet.com/thanksgiving-pet-safety</loc><lastmod>2026-11-10</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
     <url><loc>https://www.meltpet.com/flea-and-tick-prevention</loc><lastmod>2026-11-14</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>

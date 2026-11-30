@@ -43,6 +43,7 @@
     var NAV_SECTIONS = {
         tools: [
             {title: '🖼️ Pin Gallery',               href: '/gallery',                     desktop: true, keywords: 'pin gallery picture board image visual cheat sheet infographic save share pinterest dog cat'},
+            {title: '🐾 New Indoor Cat Planner',     href: '/new-indoor-cat-planner',      desktop: true, keywords: 'new indoor cat planner kitten first month checklist budget apartment multi cat supplies setup'},
             {title: '🔍 Breed Finder Hub',          href: '/breed-finder',                desktop: true, keywords: 'breed finder quiz dog cat match finder hub'},
             {title: '🐶 Dog Breed Finder',          href: '/dog-breed-finder',            desktop: true, keywords: 'dog breed finder quiz match what dog should i get puppy breed selector'},
             {title: '🐱 Cat Breed Finder',          href: '/cat-breed-finder',            desktop: true, keywords: 'cat breed finder quiz match what cat should i get kitten breed selector'},

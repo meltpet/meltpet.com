@@ -34,6 +34,7 @@
 - [Dog Breed Finder](https://www.meltpet.com/dog-breed-finder): 5-question dog breed matching quiz.
 - [Cat Breed Finder](https://www.meltpet.com/cat-breed-finder): 5-question cat breed matching quiz.
 - [Monthly Pet Cost Calculator](https://www.meltpet.com/monthly-pet-cost): Real monthly cost of dog/cat ownership by size.
+- [New Indoor Cat Planner](https://www.meltpet.com/new-indoor-cat-planner): Six questions, then a first-week routine, a 30-day timeline, a setup list and a saveable checklist for a new indoor cat.
 - [Adopt vs Buy Analysis](https://www.meltpet.com/adopt-vs-buy): Cost comparison of shelter adoption vs breeder purchase.
 - [Toxic Food Checker](https://www.meltpet.com/toxic-food-checker): Is it safe for your dog to eat? Instant lookup.
 - [Cat Calorie Calculator](https://www.meltpet.com/cat-calorie-calculator): RER + DER feeding math for cats.
