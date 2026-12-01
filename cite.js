@@ -29,8 +29,12 @@
     ta.style.opacity = '0';
     document.body.appendChild(ta);
     ta.select();
-    try { document.execCommand('copy'); done(); } catch (e) { /* 静默 */ }
+    // execCommand 失败时返回 false 而不抛异常 —— 不能无条件调 done()，
+    // 否则按钮会显示 Copied 但剪贴板是空的（假成功）。
+    var ok = false;
+    try { ok = document.execCommand('copy'); } catch (e) { ok = false; }
     document.body.removeChild(ta);
+    if (ok) done();
   }
 
   function bind() {
