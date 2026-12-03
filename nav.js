@@ -94,6 +94,7 @@
             {title: '💩 Why Dogs Eat Poop',          href: '/why-do-dogs-eat-poop',             desktop: true, keywords: 'dog eat poop coprophagia feces why behavior stop stool eating'},
             {title: '👣 Why Dogs Follow You',        href: '/why-do-dogs-follow-you-everywhere', desktop: true, keywords: 'dog follow everywhere clingy velcro shadow behavior'},
             {title: '🦨 Why Dogs Roll in Smelly Things', href: '/why-do-dogs-roll-in-smelly-things', desktop: true, keywords: 'dog roll dead things smelly gross behavior scent camouflage'},
+            {title: '🏃 Why Dogs Run Off',            href: '/why-dogs-run-off-and-come-back', desktop: true, keywords: 'dog runs off runs away escape roam roaming come back recall wandering village dog lost escape yard bolted door gate matted coat elevator fear'},
             {title: '👀 Why Dogs Stare at You',       href: '/why-does-my-dog-stare-at-me',   desktop: true, keywords: 'dog stare at me why gazing behavior oxytocin love eye contact bond'},
             {title: '🦮 Why Dogs Wag Their Tails',    href: '/why-do-dogs-wag-their-tails',   desktop: true, keywords: 'dog wag tail why communication happy excited left right asymmetry'},
             {title: '🐾 Why Cats Knead',             href: '/why-does-my-cat-knead-me',        desktop: true, keywords: 'cat knead behavior why biscuits paws kneading'},
