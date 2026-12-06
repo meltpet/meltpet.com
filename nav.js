@@ -72,6 +72,7 @@
             {title: '🌭 Dachshund',                 href: '/dachshund-guide',                desktop: true, keywords: 'dachshund dog breed guide IVDD spine back wiener dog cost temperament'},
             {title: '🐩 Poodle',                     href: '/poodle-guide',                   desktop: true, keywords: 'poodle dog breed guide toy miniature standard cost grooming intelligence hypoallergenic'},
             {title: '🐕 Pembroke Welsh Corgi',       href: '/corgi-guide',                     desktop: true, keywords: 'corgi pembroke welsh dog breed guide IVDD DM herding cost temperament'},
+            {title: '🐕 Jack Russell Terrier',      href: '/jack-russell-terrier',           desktop: true, keywords: 'jack russell terrier JRT parson russell fox terrier small dog high energy prey drive flat apartment exercise shedding'},
             {title: '⚔️ Golden vs Labrador',         href: '/golden-vs-labrador',              desktop: true, keywords: 'golden retriever vs labrador comparison which is better family dog temperament cost health'}
         ],
         cats: [
