@@ -117,6 +117,7 @@
             {title: '📢 Stop Excessive Barking',    href: '/how-to-stop-dog-barking',          desktop: true, keywords: 'stop dog barking excessive why fix source training no shock collar'},
             {title: '🦮 Leash Training: Stop Pulling', href: '/leash-training-pulling-dog',   desktop: true, keywords: 'leash training pulling dog stop 7 days tree u-turn method'},
             {title: '☀️ Summer Dog Safety',          href: '/summer-dog-safety',                desktop: true, keywords: 'summer dog safety hot pavement heatstroke prevention paws water'},
+            {title: '❄️ Winter Dog Safety',          href: '/winter-dog-snow-salt',          desktop: true, keywords: 'winter dog safety snow salt ice melt antifreeze frostbite paws cold weather dog wont come in'},
             {title: '🎆 Calm Dog During Fireworks',  href: '/calm-dog-during-fireworks',        desktop: true, keywords: 'calm dog fireworks july 4th safe room noise phobia desensitization'},
             {title: '🐕 Dog Park Etiquette',        href: '/dog-park-etiquette',               desktop: true, keywords: 'dog park etiquette rules norms behavior first visit'},
             {title: '✂️ DIY vs Pro Grooming',       href: '/diy-dog-grooming-vs-professional', desktop: true, keywords: 'diy dog grooming vs professional cost clippers breed guide doodle double coat shave'},
