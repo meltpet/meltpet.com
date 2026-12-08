@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" fill="none" role="img" aria-labelledby="title desc">
+  <title id="title">How Long Can You Leave a Cat Alone? Age and situation breakdown</title>
+  <desc id="desc">A clean comparison chart showing practical time limits for kittens, adult cats, senior or unwell cats, and the point where a daily visitor is needed.</desc>
+
+  <rect width="800" height="450" rx="18" fill="#F7F1E6"/>
+  <rect x="28" y="24" width="744" height="402" rx="16" fill="#FFFDF8" stroke="#E7D9C1" stroke-width="1"/>
+
+  <text x="56" y="70" font-family="Inter, Arial, Helvetica, sans-serif" font-size="24" font-weight="700" fill="#3B3024">How Long Can You Leave a Cat Alone?</text>
+  <text x="56" y="96" font-family="Inter, Arial, Helvetica, sans-serif" font-size="14" fill="#736552">By age and situation. The setup before you leave decides whether it goes well.</text>
+
+  <g font-family="Inter, Arial, Helvetica, sans-serif">
+    <text x="56" y="143" font-size="15" font-weight="700" fill="#3B3024">Under 4 months</text>
+    <rect x="260" y="129" width="62" height="22" rx="11" fill="#D8A76E"/>
+    <text x="350" y="145" font-size="15" fill="#4F4436">A few hours — not overnight</text>
+
+    <text x="56" y="193" font-size="15" font-weight="700" fill="#3B3024">Kitten, 4–12 months</text>
+    <rect x="260" y="179" width="120" height="22" rx="11" fill="#D98E32"/>
+    <text x="408" y="195" font-size="15" fill="#4F4436">A short day, with a check-in</text>
+
+    <text x="56" y="243" font-size="15" font-weight="700" fill="#3B3024">Healthy adult, 1–6 years</text>
+    <rect x="260" y="229" width="210" height="22" rx="11" fill="#E87922"/>
+    <text x="498" y="245" font-size="15" fill="#4F4436">Up to about 12 hours</text>
+
+    <text x="56" y="293" font-size="15" font-weight="700" fill="#3B3024">Senior 10+ or unwell</text>
+    <rect x="260" y="279" width="82" height="22" rx="11" fill="#9A5A24"/>
+    <text x="370" y="295" font-size="15" fill="#4F4436">Much less than an adult’s</text>
+
+    <text x="56" y="343" font-size="15" font-weight="700" fill="#3B3024">Past 24 hours, any age</text>
+    <rect x="260" y="329" width="36" height="22" rx="11" fill="#43545A"/>
+    <text x="324" y="345" font-size="15" fill="#4F4436">A person has to check in daily</text>
+  </g>
+
+  <line x1="56" y1="382" x2="744" y2="382" stroke="#E7D9C1" stroke-width="1"/>
+  <text x="56" y="410" font-family="Inter, Arial, Helvetica, sans-serif" font-size="12" fill="#8A7B66">Sources: Cats Protection; 2021 AAHA/AAFP Feline Life Stage Guidelines; Vitale et al., Current Biology 2019.</text>
+  <text x="56" y="430" font-family="Inter, Arial, Helvetica, sans-serif" font-size="12" fill="#8A7B66">Full breakdown, warning signs and setup checklist at meltpet.com</text>
+</svg>
